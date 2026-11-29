@@ -66,7 +66,8 @@ export default function Map({ locations, center, userLocation }: MapProps) {
     >
       <TileLayer
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
-        url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png" // Light, readable premium tiles
+        url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" // CARTO now requires an API key; OSM standard tiles need none
+        maxZoom={19}
       />
       <Recenter center={center} />
       

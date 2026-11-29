@@ -24,3 +24,12 @@ dist-ssr
 *.sw?
 
 .env
+
+# Secrets
+*.env
+.env.*
+!.env.example
+credentials.json
+token.json
+*.pem
+*.key
