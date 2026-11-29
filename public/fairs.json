@@ -27,63 +27,78 @@
     "url": "https://solastcenturyfair.co.uk/"
   },
   {
-    "id": "fc_0_1795607637387",
-    "name": "Southbank Centre Winter Market",
-    "lat": 51.5045,
-    "lng": -0.1122,
+    "id": "fc_0_1795976144746",
+    "name": "Flea Market at Leyton",
+    "lat": 51.5583,
+    "lng": -0.0075,
     "type": "fair",
-    "date": "Seasonal (December through January)",
+    "date": "Every Sunday",
     "next_dates": [
-      "2026-12-01",
-      "2026-12-08",
-      "2026-12-15",
-      "2026-12-22"
+      "2023-10-08",
+      "2023-10-15",
+      "2023-10-22",
+      "2023-10-29"
     ],
-    "url": "https://www.southbankcentre.co.uk/whats-on/winter-market"
+    "url": "https://www.timeout.com/london/shopping/flea-market-at-leyton"
   },
   {
-    "id": "fc_1_1795607637387",
+    "id": "fc_1_1795976144746",
     "name": "The Vintage Fair",
-    "lat": 51.5155,
-    "lng": -0.0805,
+    "lat": 51.4875,
+    "lng": -0.1368,
     "type": "fair",
     "date": "Monthly",
     "next_dates": [
-      "2026-11-05",
-      "2026-12-03",
-      "2027-01-07",
-      "2027-02-04"
+      "2023-10-14",
+      "2023-11-11",
+      "2023-12-09",
+      "2024-01-13"
     ],
-    "url": "https://www.thevintagefair.com"
+    "url": "https://www.timeout.com/london/shopping/the-vintage-fair"
   },
   {
-    "id": "fc_2_1795607637387",
+    "id": "fc_2_1795976144746",
     "name": "Camden Market",
-    "lat": 51.5413,
-    "lng": -0.1425,
+    "lat": 51.5393,
+    "lng": -0.1423,
     "type": "fair",
     "date": "Weekends",
     "next_dates": [
-      "2026-11-26",
-      "2026-11-27",
-      "2026-12-03",
-      "2026-12-04"
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-14",
+      "2023-10-15"
     ],
-    "url": "https://www.camdenmarket.com"
+    "url": "https://www.timeout.com/london/shopping/camden-market"
   },
   {
-    "id": "fc_3_1795607637387",
-    "name": "Brick Lane Vintage Market",
-    "lat": 51.5205,
-    "lng": -0.0711,
+    "id": "fc_3_1795976144746",
+    "name": "St. Andrews Christmas Market",
+    "lat": 51.5865,
+    "lng": -0.1415,
     "type": "fair",
-    "date": "Weekends",
+    "date": "Yearly (Christmas Season)",
     "next_dates": [
-      "2026-11-26",
-      "2026-11-27",
-      "2026-12-03",
-      "2026-12-04"
+      "2023-12-01",
+      "2023-12-02",
+      "2023-12-03",
+      "2023-12-04"
     ],
-    "url": "https://www.bricklanemarket.com"
+    "url": "https://www.timeout.com/london/shopping/st-andrews-christmas-market"
+  },
+  {
+    "id": "fc_4_1795976144746",
+    "name": "Bermondsey Antiques Market",
+    "lat": 51.492565,
+    "lng": -0.070308,
+    "type": "fair",
+    "date": "Every Friday",
+    "next_dates": [
+      "2023-10-06",
+      "2023-10-13",
+      "2023-10-20",
+      "2023-10-27"
+    ],
+    "url": "https://www.timeout.com/london/shopping/bermondsey-antiques-market"
   }
 ]
