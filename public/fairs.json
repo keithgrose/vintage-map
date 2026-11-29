@@ -27,78 +27,48 @@
     "url": "https://solastcenturyfair.co.uk/"
   },
   {
-    "id": "fc_0_1795976144746",
-    "name": "Flea Market at Leyton",
-    "lat": 51.5583,
-    "lng": -0.0075,
-    "type": "fair",
-    "date": "Every Sunday",
-    "next_dates": [
-      "2023-10-08",
-      "2023-10-15",
-      "2023-10-22",
-      "2023-10-29"
-    ],
-    "url": "https://www.timeout.com/london/shopping/flea-market-at-leyton"
-  },
-  {
-    "id": "fc_1_1795976144746",
-    "name": "The Vintage Fair",
-    "lat": 51.4875,
-    "lng": -0.1368,
+    "id": "fc_0_1795976675736",
+    "name": "Finnish Church Christmas Fair",
+    "lat": 51.5145,
+    "lng": -0.1139,
     "type": "fair",
     "date": "Monthly",
     "next_dates": [
-      "2023-10-14",
-      "2023-11-11",
-      "2023-12-09",
-      "2024-01-13"
+      "2026-11-28",
+      "2026-12-28",
+      "2026-01-28",
+      "2026-02-28"
     ],
-    "url": "https://www.timeout.com/london/shopping/the-vintage-fair"
+    "url": "https://www.finnishchurch.org.uk"
   },
   {
-    "id": "fc_2_1795976144746",
-    "name": "Camden Market",
-    "lat": 51.5393,
-    "lng": -0.1423,
+    "id": "fc_1_1795976675736",
+    "name": "Chelsea Barracks Winter Fair",
+    "lat": 51.4905,
+    "lng": -0.1525,
     "type": "fair",
-    "date": "Weekends",
+    "date": "Monthly",
     "next_dates": [
-      "2023-10-07",
-      "2023-10-08",
-      "2023-10-14",
-      "2023-10-15"
+      "2026-11-28",
+      "2026-12-28",
+      "2026-01-28",
+      "2026-02-28"
     ],
-    "url": "https://www.timeout.com/london/shopping/camden-market"
+    "url": "https://www.chelseabarracks.com"
   },
   {
-    "id": "fc_3_1795976144746",
-    "name": "St. Andrews Christmas Market",
-    "lat": 51.5865,
-    "lng": -0.1415,
+    "id": "fc_2_1795976675736",
+    "name": "Novikov Mayfair Christmas Market",
+    "lat": 51.5112,
+    "lng": -0.1482,
     "type": "fair",
-    "date": "Yearly (Christmas Season)",
+    "date": "Seasonal",
     "next_dates": [
-      "2023-12-01",
-      "2023-12-02",
-      "2023-12-03",
-      "2023-12-04"
+      "2026-11-28",
+      "2026-12-01",
+      "2026-12-05",
+      "2026-12-12"
     ],
-    "url": "https://www.timeout.com/london/shopping/st-andrews-christmas-market"
-  },
-  {
-    "id": "fc_4_1795976144746",
-    "name": "Bermondsey Antiques Market",
-    "lat": 51.492565,
-    "lng": -0.070308,
-    "type": "fair",
-    "date": "Every Friday",
-    "next_dates": [
-      "2023-10-06",
-      "2023-10-13",
-      "2023-10-20",
-      "2023-10-27"
-    ],
-    "url": "https://www.timeout.com/london/shopping/bermondsey-antiques-market"
+    "url": "https://www.novikovlondon.com"
   }
 ]
