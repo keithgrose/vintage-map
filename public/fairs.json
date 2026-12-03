@@ -27,48 +27,78 @@
     "url": "https://solastcenturyfair.co.uk/"
   },
   {
-    "id": "fc_0_1795976675736",
-    "name": "Finnish Church Christmas Fair",
-    "lat": 51.5145,
-    "lng": -0.1139,
+    "id": "fc_0_1796260734448",
+    "name": "Camden Market",
+    "lat": 51.5413,
+    "lng": -0.1423,
     "type": "fair",
-    "date": "Monthly",
+    "date": "Every Weekend",
     "next_dates": [
-      "2026-11-28",
-      "2026-12-28",
-      "2026-01-28",
-      "2026-02-28"
+      "2023-10-01",
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-14"
     ],
-    "url": "https://www.finnishchurch.org.uk"
+    "url": "https://www.camdenmarket.com"
   },
   {
-    "id": "fc_1_1795976675736",
-    "name": "Chelsea Barracks Winter Fair",
-    "lat": 51.4905,
-    "lng": -0.1525,
+    "id": "fc_1_1796260734448",
+    "name": "Portobello Road Market",
+    "lat": 51.5195,
+    "lng": -0.2106,
     "type": "fair",
-    "date": "Monthly",
+    "date": "Every Saturday",
     "next_dates": [
-      "2026-11-28",
-      "2026-12-28",
-      "2026-01-28",
-      "2026-02-28"
+      "2023-09-30",
+      "2023-10-07",
+      "2023-10-14",
+      "2023-10-21"
     ],
-    "url": "https://www.chelseabarracks.com"
+    "url": "https://www.portobelloroad.co.uk"
   },
   {
-    "id": "fc_2_1795976675736",
-    "name": "Novikov Mayfair Christmas Market",
-    "lat": 51.5112,
-    "lng": -0.1482,
+    "id": "fc_2_1796260734448",
+    "name": "Bermondsey Antiques Market",
+    "lat": 51.4972,
+    "lng": -0.0659,
     "type": "fair",
-    "date": "Seasonal",
+    "date": "Every Friday",
     "next_dates": [
-      "2026-11-28",
-      "2026-12-01",
-      "2026-12-05",
-      "2026-12-12"
+      "2023-09-29",
+      "2023-10-06",
+      "2023-10-13",
+      "2023-10-20"
     ],
-    "url": "https://www.novikovlondon.com"
+    "url": "https://www.bermondseyantiques.com"
+  },
+  {
+    "id": "fc_3_1796260734448",
+    "name": "Old Spitalfields Market",
+    "lat": 51.5196,
+    "lng": -0.0754,
+    "type": "fair",
+    "date": "Every Sunday",
+    "next_dates": [
+      "2023-10-01",
+      "2023-10-08",
+      "2023-10-15",
+      "2023-10-22"
+    ],
+    "url": "https://www.oldspitalfieldsmarket.com"
+  },
+  {
+    "id": "fc_4_1796260734448",
+    "name": "Angel Islington Flea Market",
+    "lat": 51.5322,
+    "lng": -0.1064,
+    "type": "fair",
+    "date": "Every Saturday",
+    "next_dates": [
+      "2023-09-30",
+      "2023-10-07",
+      "2023-10-14",
+      "2023-10-21"
+    ],
+    "url": "https://angelislingtonfleamarket.com"
   }
 ]
