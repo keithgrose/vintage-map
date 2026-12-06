@@ -27,55 +27,55 @@
     "url": "https://solastcenturyfair.co.uk/"
   },
   {
-    "id": "fc_0_1796260734448",
+    "id": "fc_0_1796561787493",
     "name": "Camden Market",
-    "lat": 51.5413,
-    "lng": -0.1423,
+    "lat": 51.5407,
+    "lng": -0.1424,
     "type": "fair",
-    "date": "Every Weekend",
+    "date": "Every weekend",
     "next_dates": [
       "2023-10-01",
-      "2023-10-07",
       "2023-10-08",
-      "2023-10-14"
+      "2023-10-15",
+      "2023-10-22"
     ],
-    "url": "https://www.camdenmarket.com"
+    "url": "https://www.camdenmarket.com/"
   },
   {
-    "id": "fc_1_1796260734448",
+    "id": "fc_1_1796561787493",
     "name": "Portobello Road Market",
-    "lat": 51.5195,
-    "lng": -0.2106,
+    "lat": 51.5211,
+    "lng": -0.2022,
     "type": "fair",
     "date": "Every Saturday",
     "next_dates": [
-      "2023-09-30",
       "2023-10-07",
       "2023-10-14",
-      "2023-10-21"
+      "2023-10-21",
+      "2023-10-28"
     ],
-    "url": "https://www.portobelloroad.co.uk"
+    "url": "http://www.portobelloroadmarket.org/"
   },
   {
-    "id": "fc_2_1796260734448",
-    "name": "Bermondsey Antiques Market",
-    "lat": 51.4972,
-    "lng": -0.0659,
+    "id": "fc_2_1796561787493",
+    "name": "Borough Market",
+    "lat": 51.5055,
+    "lng": -0.0916,
     "type": "fair",
-    "date": "Every Friday",
+    "date": "Every Thursday to Saturday",
     "next_dates": [
-      "2023-09-29",
+      "2023-10-05",
       "2023-10-06",
-      "2023-10-13",
-      "2023-10-20"
+      "2023-10-07",
+      "2023-10-12"
     ],
-    "url": "https://www.bermondseyantiques.com"
+    "url": "https://boroughmarket.org.uk/"
   },
   {
-    "id": "fc_3_1796260734448",
-    "name": "Old Spitalfields Market",
-    "lat": 51.5196,
-    "lng": -0.0754,
+    "id": "fc_3_1796561787493",
+    "name": "Spitalfields Market",
+    "lat": 51.5248,
+    "lng": -0.0732,
     "type": "fair",
     "date": "Every Sunday",
     "next_dates": [
@@ -84,21 +84,21 @@
       "2023-10-15",
       "2023-10-22"
     ],
-    "url": "https://www.oldspitalfieldsmarket.com"
+    "url": "https://spitalfields.co.uk/"
   },
   {
-    "id": "fc_4_1796260734448",
-    "name": "Angel Islington Flea Market",
-    "lat": 51.5322,
-    "lng": -0.1064,
+    "id": "fc_4_1796561787493",
+    "name": "The Vintage Fair",
+    "lat": 51.4875,
+    "lng": -0.1384,
     "type": "fair",
-    "date": "Every Saturday",
+    "date": "Monthly",
     "next_dates": [
-      "2023-09-30",
-      "2023-10-07",
-      "2023-10-14",
-      "2023-10-21"
+      "2023-10-15",
+      "2023-11-19",
+      "2023-12-17",
+      "2024-01-21"
     ],
-    "url": "https://angelislingtonfleamarket.com"
+    "url": "https://www.thevintagefair.com/"
   }
 ]
