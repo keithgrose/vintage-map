@@ -1,0 +1,104 @@
+[
+  {
+    "id": "frock-me-1",
+    "name": "Frock Me! Vintage Fashion Fair",
+    "lat": 51.498,
+    "lng": -0.165,
+    "type": "fair",
+    "date": "Monthly (Check Website)",
+    "url": "https://www.frockmevintagefashion.com/"
+  },
+  {
+    "id": "pop-up-vintage-1",
+    "name": "Pop Up Vintage Fairs London",
+    "lat": 51.52,
+    "lng": -0.111,
+    "type": "fair",
+    "date": "Monthly",
+    "url": "https://popupvintagefairs.co.uk/"
+  },
+  {
+    "id": "so-last-century-1",
+    "name": "So Last Century Vintage Market",
+    "lat": 51.439,
+    "lng": -0.021,
+    "type": "fair",
+    "date": "Check Website",
+    "url": "https://solastcenturyfair.co.uk/"
+  },
+  {
+    "id": "fc_0_1796260734448",
+    "name": "Camden Market",
+    "lat": 51.5413,
+    "lng": -0.1423,
+    "type": "fair",
+    "date": "Every Weekend",
+    "next_dates": [
+      "2023-10-01",
+      "2023-10-07",
+      "2023-10-08",
+      "2023-10-14"
+    ],
+    "url": "https://www.camdenmarket.com"
+  },
+  {
+    "id": "fc_1_1796260734448",
+    "name": "Portobello Road Market",
+    "lat": 51.5195,
+    "lng": -0.2106,
+    "type": "fair",
+    "date": "Every Saturday",
+    "next_dates": [
+      "2023-09-30",
+      "2023-10-07",
+      "2023-10-14",
+      "2023-10-21"
+    ],
+    "url": "https://www.portobelloroad.co.uk"
+  },
+  {
+    "id": "fc_2_1796260734448",
+    "name": "Bermondsey Antiques Market",
+    "lat": 51.4972,
+    "lng": -0.0659,
+    "type": "fair",
+    "date": "Every Friday",
+    "next_dates": [
+      "2023-09-29",
+      "2023-10-06",
+      "2023-10-13",
+      "2023-10-20"
+    ],
+    "url": "https://www.bermondseyantiques.com"
+  },
+  {
+    "id": "fc_3_1796260734448",
+    "name": "Old Spitalfields Market",
+    "lat": 51.5196,
+    "lng": -0.0754,
+    "type": "fair",
+    "date": "Every Sunday",
+    "next_dates": [
+      "2023-10-01",
+      "2023-10-08",
+      "2023-10-15",
+      "2023-10-22"
+    ],
+    "url": "https://www.oldspitalfieldsmarket.com"
+  },
+  {
+    "id": "fc_4_1796260734448",
+    "name": "Angel Islington Flea Market",
+    "lat": 51.5322,
+    "lng": -0.1064,
+    "type": "fair",
+    "date": "Every Saturday",
+    "next_dates": [
+      "2023-09-30",
+      "2023-10-07",
+      "2023-10-14",
+      "2023-10-21"
+    ],
+    "url": "https://angelislingtonfleamarket.com"
+  }
+]

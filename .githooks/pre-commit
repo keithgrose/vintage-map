@@ -1,0 +1,10 @@
+#!/bin/sh
+# Block commits that include common secret files or obvious secret values.
+blocked=$(git diff --cached --name-only --diff-filter=ACM | grep -E '(^|/)(\.env(\..*)?|.*\.env|credentials\.json|token\.json|.*\.pem|.*\.key)$' | grep -v '\.env\.example$')
+if [ -n "$blocked" ]; then
+  echo "pre-commit: refusing to commit secret files:"; echo "$blocked"; exit 1
+fi
+if git diff --cached -U0 | grep -E '^\+' | grep -qE 'AIza[0-9A-Za-z_-]{35}|sk-[A-Za-z0-9]{20,}|gh[pousr]_[A-Za-z0-9]{30,}|-----BEGIN [A-Z ]*PRIVATE KEY'; then
+  echo "pre-commit: staged changes look like they contain a secret. Commit blocked."; exit 1
+fi
+exit 0
