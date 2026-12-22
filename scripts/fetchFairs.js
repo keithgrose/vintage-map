@@ -51,7 +51,7 @@ async function fetchFairs() {
     // Target a TimeOut London article listing the best vintage markets/fairs
     const targetUrl = 'https://www.timeout.com/london/shopping/best-vintage-shops-and-markets-in-london';
     
-    const response = await fetch('https://api.firecrawl.dev/v1/scrape', {
+    const response = await fetch('https://api.firecrawl.dev/v2/scrape', {
       method: 'POST',
       headers: {
         'Authorization': `Bearer ${FIRECRAWL_API_KEY}`,
@@ -59,8 +59,8 @@ async function fetchFairs() {
       },
       body: JSON.stringify({
         url: targetUrl,
-        formats: ['extract'],
-        extract: {
+        formats: [{
+          type: 'json',
           prompt: "Find all the vintage fairs, flea markets, car boot sales, antique markets, and vintage pop-ups mentioned on this page. Do not include permanent vintage shops, only markets, sales, and fairs.",
           schema: {
             type: "object",
@@ -87,7 +87,7 @@ async function fetchFairs() {
             },
             required: ["events"]
           }
-        }
+        }]
       })
     });
 
@@ -97,8 +97,8 @@ async function fetchFairs() {
 
     const result = await response.json();
     
-    if (result.success && result.data && result.data.extract && result.data.extract.events) {
-      const extractedEvents = result.data.extract.events;
+    if (result.success && result.data && result.data.json && result.data.json.events) {
+      const extractedEvents = result.data.json.events;
       console.log(`Firecrawl successfully extracted ${extractedEvents.length} events!`);
       
       extractedEvents.forEach((event, idx) => {
