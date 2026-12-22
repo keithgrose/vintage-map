@@ -8,6 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
+    "test": "node --test scripts/fairs.test.js",
     "fetch-data": "node scripts/fetchShops.js && node scripts/fetchFairs.js"
   },
   "dependencies": {

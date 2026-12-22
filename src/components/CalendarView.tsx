@@ -76,7 +76,7 @@ export default function CalendarView({ fairs }: CalendarViewProps) {
                 (selectedEvents.length > 0 ? selectedEvents : events).map(e => (
                   <tr key={e.id} style={{ borderBottom: '1px solid rgba(255,255,255,0.05)' }}>
                     <td style={{ padding: '12px', fontWeight: 600, color: 'var(--color-accent-fair)' }}>{e.name}</td>
-                    <td style={{ padding: '12px', fontSize: '0.9rem' }}>{e.next_dates?.[0] || e.date}</td>
+                    <td style={{ padding: '12px', fontSize: '0.9rem' }}>{selectedEvents.length > 0 ? formatDate(selectedDate) : e.date}</td>
                     <td style={{ padding: '12px', display: 'flex', gap: '8px' }}>
                       {e.url && <a href={e.url} target="_blank" rel="noreferrer" style={{ color: '#3B82F6', fontSize: '0.9rem' }}>Website</a>}
                       {e.gmapsUrl && <a href={e.gmapsUrl} target="_blank" rel="noreferrer" style={{ color: 'var(--color-text)', fontSize: '0.9rem', textDecoration: 'underline' }}>Directions</a>}

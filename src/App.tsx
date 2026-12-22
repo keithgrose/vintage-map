@@ -111,6 +111,7 @@ function App() {
         gmapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((s.name || 'Shop') + ' London')}`
       }));
       
+      const today = new Date().toLocaleDateString('en-CA'); // YYYY-MM-DD
       const normalizedFairs: Location[] = fairs.map((f: any) => ({
         id: f.id || Math.random().toString(),
         name: f.name,
@@ -118,10 +119,11 @@ function App() {
         lng: f.lng,
         type: 'fair',
         date: f.date,
-        next_dates: f.next_dates || [],
+        next_dates: (f.next_dates || []).filter((d: string) => d >= today),
+        address: f.address,
         url: f.url,
-        gmapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(f.name + ' London')}`
-      }));
+        gmapsUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(f.address || f.name + ' London')}`
+      })).filter((f: Location) => f.next_dates!.length > 0);
       
       setLocations([...normalizedShops, ...normalizedFairs]);
       setLoading(false);

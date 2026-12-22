@@ -1,7 +1,14 @@
 import fs from 'fs';
 import path from 'path';
+import { reportFailure } from './lib/report.js';
 
-const OVERPASS_URL = 'https://overpass-api.de/api/interpreter';
+// The main server often returns 502/504 when busy, so retry and then try a second public server.
+const OVERPASS_URLS = [
+  'https://overpass-api.de/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
+];
+const ATTEMPTS_PER_SERVER = 2;
+const RETRY_DELAY_MS = 20_000;
 
 const query = `
   [out:json][timeout:60];
@@ -14,24 +21,40 @@ const query = `
   out skel qt;
 `;
 
+async function queryOverpass() {
+  const errors = [];
+  for (const url of OVERPASS_URLS) {
+    for (let attempt = 1; attempt <= ATTEMPTS_PER_SERVER; attempt++) {
+      try {
+        const response = await fetch(url, {
+          method: 'POST',
+          body: 'data=' + encodeURIComponent(query),
+          headers: {
+            'Content-Type': 'application/x-www-form-urlencoded',
+            'User-Agent': 'VintageMapBot/1.0'
+          },
+          signal: AbortSignal.timeout(90_000)
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+        // Overpass can time out part-way and still answer 200 with a remark and few or no results.
+        if (!data.elements?.length) throw new Error(data.remark || 'empty result');
+        return data;
+      } catch (error) {
+        errors.push(`${new URL(url).host}: ${error.message}`);
+        console.warn(`Attempt ${attempt} failed for ${url}: ${error.message}`);
+        if (attempt < ATTEMPTS_PER_SERVER) await new Promise(resolve => setTimeout(resolve, RETRY_DELAY_MS));
+      }
+    }
+  }
+  throw new Error(errors.join('; '));
+}
+
 async function fetchShops() {
   console.log('Fetching shops from Overpass API...');
   try {
-    const response = await fetch(OVERPASS_URL, {
-      method: 'POST',
-      body: 'data=' + encodeURIComponent(query),
-      headers: { 
-        'Content-Type': 'application/x-www-form-urlencoded',
-        'User-Agent': 'VintageMapBot/1.0'
-      }
-    });
+    const data = await queryOverpass();
 
-    if (!response.ok) {
-      throw new Error(`HTTP error! status: ${response.status}`);
-    }
-
-    const data = await response.json();
-    
     // Process and normalize the data
     const shops = data.elements.filter(el => el.type === 'node' && el.tags).map(el => {
       let type = 'vintage';
@@ -58,9 +81,7 @@ async function fetchShops() {
     fs.writeFileSync(outputPath, JSON.stringify(shops, null, 2));
     console.log(`Wrote shops data to ${outputPath}`);
   } catch (error) {
-    console.error('Error fetching shops:', error.message);
-    console.log('Falling back to existing shops.json cache.');
-    process.exit(0);
+    reportFailure(`Shops: ${error.message}. Keeping the existing shops.json.`);
   }
 }
 
