@@ -215,6 +215,16 @@
     "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Mind%20London"
   },
   {
+    "id": "node_660899255",
+    "name": "Mind",
+    "lat": 51.5606514,
+    "lon": -0.0740564,
+    "type": "charity",
+    "address": "131-133 Stoke Newington High Street",
+    "hours": "Mo-Sa 10:00-18:00; Su 11:00-17:00",
+    "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Mind%20London"
+  },
+  {
     "id": "node_661167473",
     "name": "Cancer Research UK",
     "lat": 51.5788176,
@@ -2435,14 +2445,6 @@
     "lon": -0.1231813,
     "type": "charity",
     "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=North%20London%20Hospice%20London"
-  },
-  {
-    "id": "node_6630184292",
-    "name": "Children's Air Ambulance",
-    "lat": 51.5804238,
-    "lon": -0.1229722,
-    "type": "charity",
-    "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Children's%20Air%20Ambulance%20London"
   },
   {
     "id": "node_6630184301",
@@ -6534,12 +6536,14 @@
   },
   {
     "id": "node_14206898656",
-    "name": "TRAID",
+    "name": "Traid Camden",
     "lat": 51.5385918,
     "lon": -0.1420979,
     "type": "charity",
     "address": "154 Camden High Street",
-    "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=TRAID%20London"
+    "hours": "Mo-Sa 11:00-19:00; Su 12:00-18:00",
+    "url": "http://traid.org.uk",
+    "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Traid%20Camden%20London"
   },
   {
     "id": "node_14249251427",
@@ -6592,10 +6596,10 @@
   {
     "id": "node_14302140854",
     "name": "Street Kidz",
-    "lat": 51.6641228,
-    "lon": -0.0841892,
+    "lat": 51.664109,
+    "lon": -0.0843395,
     "type": "charity",
-    "address": "151",
+    "address": "151 Lancaster Road",
     "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Street%20Kidz%20London"
   },
   {
@@ -6608,5 +6612,24 @@
     "hours": "Mo-Sa 10:00-18:00; Su 12:00-16:00",
     "url": "https://www.oxfam.org.uk/shops/oxfam-shop-herne-hill/",
     "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Oxfam%20London"
+  },
+  {
+    "id": "node_14458589401",
+    "name": "Traid Hammersmith",
+    "lat": 51.4924795,
+    "lon": -0.2300289,
+    "type": "charity",
+    "address": "119 King Street",
+    "hours": "Mo-Sa 10:00-18:00; Su 11:00-17:00",
+    "url": "http://traid.org.uk",
+    "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Traid%20Hammersmith%20London"
+  },
+  {
+    "id": "node_14472361307",
+    "name": "Islamic Relief",
+    "lat": 51.5178698,
+    "lon": -0.0655968,
+    "type": "charity",
+    "gmapsUrl": "https://www.google.com/maps/search/?api=1&query=Islamic%20Relief%20London"
   }
 ]

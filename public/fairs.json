@@ -1,29 +1,344 @@
 [
   {
-    "id": "frock-me-1",
+    "id": "hackney-flea-the-giant-london-flea-e15-2gz",
+    "name": "The Giant London Flea",
+    "lat": 51.548603,
+    "lng": -0.024062,
+    "type": "fair",
+    "date": "Sun, 3 Jan 2027 (+2 more dates)",
+    "next_dates": [
+      "2027-01-03",
+      "2027-02-07",
+      "2027-03-07"
+    ],
+    "address": "Queen Elizabeth Olympic Park. E15 2GZ",
+    "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002795436063",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "hackney-flea-hackney-flea-market-n16-0as",
+    "name": "Hackney Flea Market",
+    "lat": 51.562065,
+    "lng": -0.078175,
+    "type": "fair",
+    "date": "Sat, 9 Jan 2027 (+21 more dates)",
+    "next_dates": [
+      "2027-01-09",
+      "2027-01-10",
+      "2027-02-13",
+      "2027-02-14",
+      "2027-03-13",
+      "2027-03-14",
+      "2027-04-03",
+      "2027-04-04",
+      "2027-05-08",
+      "2027-05-09",
+      "2027-06-12",
+      "2027-06-13",
+      "2027-07-10",
+      "2027-07-11",
+      "2027-08-28",
+      "2027-08-29",
+      "2027-09-11",
+      "2027-09-12",
+      "2027-10-16",
+      "2027-10-17",
+      "2027-11-27",
+      "2027-11-28"
+    ],
+    "address": "Stoke Newington Church St, N16 0AS",
+    "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998899376845",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "hackney-flea-big-south-london-flea-se15-3sn",
+    "name": "Big South London Flea",
+    "lat": 51.469833,
+    "lng": -0.066014,
+    "type": "fair",
+    "date": "Sat, 16 Jan 2027 (+2 more dates)",
+    "next_dates": [
+      "2027-01-16",
+      "2027-04-10",
+      "2027-10-23"
+    ],
+    "address": "Unit 8, Copeland Park. SE15 3SN",
+    "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568?aff=oddtdtcreator",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "judys-judy-s-marylebone-market-nw1-6ax",
+    "name": "Judy's Marylebone Market",
+    "lat": 51.52435,
+    "lng": -0.16003,
+    "type": "fair",
+    "date": "Sat, 16 Jan 2027 (+1 more date)",
+    "next_dates": [
+      "2027-01-16",
+      "2027-04-17"
+    ],
+    "address": "St Cyprian's Church, Clarence Gate, Glentworth Street, London NW1 6AX",
+    "url": "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3",
+    "source": "judys"
+  },
+  {
+    "id": "hackney-flea-peckham-salvage-yard-se15-3sn",
+    "name": "Peckham Salvage Yard",
+    "lat": 51.469833,
+    "lng": -0.065814,
+    "type": "fair",
+    "date": "Sat, 16 Jan 2027 (+3 more dates)",
+    "next_dates": [
+      "2027-01-16",
+      "2027-01-17",
+      "2027-04-11",
+      "2027-10-24"
+    ],
+    "address": "Unit 8, Copeland Park. SE15 3SN",
+    "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639?aff=oddtdtcreator",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "judys-judy-s-east-london-market-e3-4qy",
+    "name": "Judy's East London Market",
+    "lat": 51.526308,
+    "lng": -0.036791,
+    "type": "fair",
+    "date": "Sun, 17 Jan 2027",
+    "next_dates": [
+      "2027-01-17"
+    ],
+    "address": "The Art Pavilion, Mile End Park, Clinton Road, London E3 4QY",
+    "url": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
+    "source": "judys"
+  },
+  {
+    "id": "go-east-go-east-vintage-creatives-market-at-eastway-baths-e9-5jh",
+    "name": "Go East Vintage & Creatives Market at Eastway Baths",
+    "lat": 51.547667,
+    "lng": -0.028314,
+    "type": "fair",
+    "date": "Sat, 23 Jan 2027",
+    "next_dates": [
+      "2027-01-23"
+    ],
+    "address": "Eastway Baths, 80 Eastway, Hackney Wick, London E9 5JH",
+    "url": "https://www.goeast.uk/",
+    "source": "go-east"
+  },
+  {
+    "id": "judys-judy-s-hampstead-market-nw11-7ah",
+    "name": "Judy's Hampstead Market",
+    "lat": 51.580208,
+    "lng": -0.189283,
+    "type": "fair",
+    "date": "Sat, 23 Jan 2027",
+    "next_dates": [
+      "2027-01-23"
+    ],
+    "address": "St. Judes on the Hill, Central Square, London NW11 7AH",
+    "url": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
+    "source": "judys"
+  },
+  {
+    "id": "judys-judy-s-hyde-park-twilight-market-w2-2qd",
+    "name": "Judy's Hyde Park Twilight Market",
+    "lat": 51.51551,
+    "lng": -0.168112,
+    "type": "fair",
+    "date": "Fri, 29 Jan 2027",
+    "next_dates": [
+      "2027-01-29"
+    ],
+    "address": "St John's Hyde Park, Hyde Park Crescent, London W2 2QD",
+    "url": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
+    "source": "judys"
+  },
+  {
+    "id": "judys-judy-s-hyde-park-market-w2-2qd",
+    "name": "Judy's Hyde Park Market",
+    "lat": 51.51551,
+    "lng": -0.167912,
+    "type": "fair",
+    "date": "Sat, 30 Jan 2027 (+1 more date)",
+    "next_dates": [
+      "2027-01-30",
+      "2027-05-08"
+    ],
+    "address": "St John’s Church, St Johns Church, Hyde Park Cres, Tyburnia, London W2 2QD",
+    "url": "https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743",
+    "source": "judys"
+  },
+  {
+    "id": "frock-me-frock-me-vintage-fashion-fair-sw3-5ee",
     "name": "Frock Me! Vintage Fashion Fair",
-    "lat": 51.498,
-    "lng": -0.165,
+    "lat": 51.487472,
+    "lng": -0.168171,
     "type": "fair",
-    "date": "Monthly (Check Website)",
-    "url": "https://www.frockmevintagefashion.com/"
+    "date": "Sun, 7 Feb 2027",
+    "next_dates": [
+      "2027-02-07"
+    ],
+    "address": "CHELSEA OLD TOWN HALL, KING’S ROAD SW3 5EE",
+    "url": "https://www.frockmevintagefashion.com/",
+    "source": "frock-me"
   },
   {
-    "id": "pop-up-vintage-1",
-    "name": "Pop Up Vintage Fairs London",
-    "lat": 51.52,
-    "lng": -0.111,
+    "id": "judys-judy-s-blackheath-market-se3-9rq",
+    "name": "Judy's Blackheath Market",
+    "lat": 51.464786,
+    "lng": 0.00953,
     "type": "fair",
-    "date": "Monthly",
-    "url": "https://popupvintagefairs.co.uk/"
+    "date": "Sat, 13 Feb 2027",
+    "next_dates": [
+      "2027-02-13"
+    ],
+    "address": "Blackheath Halls, 23 Lee Road, Blackheath, London SE3 9RQ",
+    "url": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0",
+    "source": "judys"
   },
   {
-    "id": "so-last-century-1",
-    "name": "So Last Century Vintage Market",
-    "lat": 51.439,
-    "lng": -0.021,
+    "id": "judys-judy-s-battersea-market-sw11-5tn",
+    "name": "Judy's Battersea Market",
+    "lat": 51.465163,
+    "lng": -0.160814,
     "type": "fair",
-    "date": "Check Website",
-    "url": "https://solastcenturyfair.co.uk/"
+    "date": "Sun, 14 Feb 2027",
+    "next_dates": [
+      "2027-02-14"
+    ],
+    "address": "Battersea Arts Centre, Lavender Hill, London SW11 5TN",
+    "url": "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec",
+    "source": "judys"
+  },
+  {
+    "id": "judys-judy-s-chelsea-market-sw3-5ee",
+    "name": "Judy's Chelsea Market",
+    "lat": 51.487472,
+    "lng": -0.167971,
+    "type": "fair",
+    "date": "Sun, 21 Feb 2027",
+    "next_dates": [
+      "2027-02-21"
+    ],
+    "address": "Chelsea Town Hall, King's Rd, London SW3 5EE",
+    "url": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db",
+    "source": "judys"
+  },
+  {
+    "id": "judys-judy-s-crystal-palace-market-se19-2rx",
+    "name": "Judy's Crystal Palace Market",
+    "lat": 51.411168,
+    "lng": -0.079376,
+    "type": "fair",
+    "date": "Sat, 27 Feb 2027",
+    "next_dates": [
+      "2027-02-27"
+    ],
+    "address": "St John the Evangelist, Upper Norwood, 1 Sylvan Rd, London SE19 2RX",
+    "url": "https://judysvintagefair.com/markets/judys-at-crystal-palace-2027-02-27-7b74f005",
+    "source": "judys"
+  },
+  {
+    "id": "judys-judy-s-wandsworth-market-sw18-3sx",
+    "name": "Judy's Wandsworth Market",
+    "lat": 51.453301,
+    "lng": -0.174547,
+    "type": "fair",
+    "date": "Sun, 28 Feb 2027",
+    "next_dates": [
+      "2027-02-28"
+    ],
+    "address": "Le Gothique, Royal Victoria Patriotic Building, John Archer Way, London SW18 3SX",
+    "url": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+    "source": "judys"
+  },
+  {
+    "id": "judys-judy-s-regent-s-park-market-nw1-7ay",
+    "name": "Judy's Regent's Park Market",
+    "lat": 51.538102,
+    "lng": -0.149338,
+    "type": "fair",
+    "date": "Sat, 6 Mar 2027",
+    "next_dates": [
+      "2027-03-06"
+    ],
+    "address": "Cecil Sharp House, 2 Regent's Park Rd, London NW1 7AY",
+    "url": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+    "source": "judys"
+  },
+  {
+    "id": "hackney-flea-under-the-flyover-flea-w6-9pj",
+    "name": "Under The Flyover Flea",
+    "lat": 51.491545,
+    "lng": -0.225412,
+    "type": "fair",
+    "date": "Sat, 1 May 2027 (+3 more dates)",
+    "next_dates": [
+      "2027-05-01",
+      "2027-06-19",
+      "2027-08-07",
+      "2027-09-18"
+    ],
+    "address": "Hammersmith London W6 9PJ",
+    "url": "https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621?aff=oddtdtcreator",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "hackney-flea-drumsheds-spring-flea-n18-3hf",
+    "name": "Drumsheds Spring Flea",
+    "lat": 51.610171,
+    "lng": -0.047981,
+    "type": "fair",
+    "date": "Sun, 6 Jun 2027",
+    "next_dates": [
+      "2027-06-06"
+    ],
+    "address": "6 Glover Drive, London, N18 3HF",
+    "url": "https://www.eventbrite.co.uk/e/drumsheds-spring-flea-tickets-2004837760711?aff=oddtdtcreator",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "hackney-flea-walthamstow-flea-market-e17-6al",
+    "name": "Walthamstow Flea Market",
+    "lat": 51.590109,
+    "lng": -0.041521,
+    "type": "fair",
+    "date": "Sun, 18 Jul 2027 (+1 more date)",
+    "next_dates": [
+      "2027-07-18",
+      "2027-10-03"
+    ],
+    "address": "Big Penny Social, 1 Priestley Way, London E17 6AL",
+    "url": "https://www.eventbrite.co.uk/e/walthamstow-flea-market-tickets-2005370779986?aff=oddtdtcreator",
+    "source": "hackney-flea"
+  },
+  {
+    "id": "judys-judy-s-crystal-palace-park-market-se19-2ga",
+    "name": "Judy's Crystal Palace Park Market",
+    "lat": 51.420617,
+    "lng": -0.070997,
+    "type": "fair",
+    "date": "Sat, 18 Sept 2027",
+    "next_dates": [
+      "2027-09-18"
+    ],
+    "address": "Crystal Palace Park, Thicket Rd, London SE19 2GA",
+    "url": "https://judysvintagefair.com/markets/judys-crystal-palace-market-2027-09-18-d5a07adc",
+    "source": "judys"
+  },
+  {
+    "id": "hackney-flea-drumsheds-summer-flea-n18-3hf",
+    "name": "Drumsheds Summer Flea",
+    "lat": 51.610171,
+    "lng": -0.047781,
+    "type": "fair",
+    "date": "Sun, 26 Sept 2027",
+    "next_dates": [
+      "2027-09-26"
+    ],
+    "address": "6 Glover Drive, London, N18 3HF",
+    "url": "https://www.eventbrite.co.uk/e/drumsheds-summer-flea-tickets-2004837792807?aff=oddtdtcreator",
+    "source": "hackney-flea"
   }
 ]
