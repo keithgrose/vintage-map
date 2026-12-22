@@ -29,7 +29,11 @@ jobs:
       - name: Install dependencies
         run: npm ci
         
+      - name: Test data parsers
+        run: npm test
+
       - name: Fetch latest data
+        id: fetch
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
         run: npm run fetch-data
@@ -57,3 +61,11 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # The site still deploys with the last good data, but the run goes red
+      # so a broken source gets noticed instead of passing silently.
+      - name: Fail if any data source was broken
+        if: steps.fetch.outputs.degraded == 'true'
+        run: |
+          echo "::error::At least one data source failed. See the 'Fetch latest data' step."
+          exit 1
